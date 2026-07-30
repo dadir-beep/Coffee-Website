@@ -1,0 +1,168 @@
+.blogs {
+    text-align: center;
+    color: white;
+}
+
+.blogs-only {
+    color: #6C5341;
+}
+
+.blogs-page {
+    background-color: black;
+}
+
+.blogs-cart {
+    border: 1px solid #6C5341;
+    color: white;
+    overflow: hidden;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    min-height: 480px;
+}
+
+.blogs-image {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    border-bottom: 1px solid #6C5341;
+    flex-shrink: 0;
+}
+
+.blog-p {
+    color: #6C5341;
+}
+
+.blogs-cart button {
+    padding: 10px;
+    width: 40%;
+    color: #fff;
+    background-color: #678B18;
+    margin: 20px;
+
+}
+
+.blogs-cart button:hover {
+    background-color: #6C5341;
+    transition: 1s;
+    scale: 1.2;
+
+}
+
+.blogs-all {
+    margin: 10px 20px 10px 20px;
+}
+
+.blogs-all .row {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: stretch;
+    gap: 20px;
+    margin: 0;
+}
+
+.blogs-all .col-md-4 {
+    flex: 1 1 0;
+    min-width: 0;
+    display: flex;
+}
+
+.blogs-all .col-md-4 > .blogs-cart {
+    width: 100%;
+}
+
+.footer {
+    color: #343a40;
+}
+
+.blogs-ficons {
+    color: white;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.icons {
+    border: 1px solid #6C5341;
+    padding: 0;
+    border-radius: 50%;
+    text-align: center;
+    height: 50px;
+    width: 50px;
+    line-height: 50px;
+}
+
+.icons:hover {
+    background-color: #6C5341;
+    transition: 1s;
+}
+
+
+.blogs-fnav {
+  list-style: none;
+  display: flex;             /* put items in a row */
+  flex-wrap: wrap;           /* allow wrap on small screens */
+  gap: 10px;                 /* small space between items */
+  justify-content: center;   /* center the nav items */
+  padding: 0;
+  margin: 20px 0;
+}
+
+.nav-all {
+  border: 2px solid #678B18;
+  padding: 10px 20px;         /* better than fixed width/height */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  transition: background-color 0.3s ease;
+  font-weight: 500;
+  cursor: pointer;
+  width: 9%;
+}
+
+.nav-all a {
+  text-decoration: none;
+  color: white;
+}
+
+.nav-all:hover {
+  background-color: #678B18;
+}
+
+.nav-all:hover a {
+  color: white;
+}
+
+.last{
+    color: white;
+    text-align: center;
+}
+.last-only{
+    color: #6C5341;
+}
+
+@media (max-width: 992px) {
+    .blogs-all .row {
+        flex-wrap: wrap;
+    }
+
+    .blogs-all .col-md-4 {
+        flex: 0 0 calc(50% - 10px);
+        max-width: calc(50% - 10px);
+    }
+}
+
+@media (max-width: 768px) {
+    .blogs-all .col-md-4 {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+
+    .blogs-cart {
+        min-height: auto;
+    }
+}

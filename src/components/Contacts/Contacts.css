@@ -1,0 +1,46 @@
+.contact {
+    text-align: center;
+    color: white;
+}
+
+.contact-page {
+    background-color: black;
+}
+
+.contact-only {
+    color: #6C5341;
+}
+
+
+
+.contact-second h2{
+    color: #fff;
+}
+
+.contact-input input {
+   
+    border: 1px solid #fff;
+    width: 100% !important;
+    color: white;
+    background-color: black;
+    padding-left: 50px;
+    padding: 10px;
+}
+.contact-second button{
+  padding: 10px;
+  width: 45%;
+  color: #fff;
+  background-color: #678B18;;
+}
+.contact-second button:hover{
+    background-color: #6C5341;
+    transition: 1s;
+    scale: 1.2;
+
+}
+.contact-second{
+    text-align: center;
+}
+
+
+
