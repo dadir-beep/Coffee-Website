@@ -50,18 +50,14 @@ const Blogs = () => {
 
       <footer className='footer'>
         <div className="row" >
-          <div className="col-md-6 text-center"  >
-
+          <div className="col-12 text-center">
             <div className='blogs-ficons' >
-
               <div className='icons'><Facebook size={24} /></div>
-              <div className='icons' ><Twitter size={24} /></div>
+              <div className='icons'><Twitter size={24} /></div>
               <div className='icons'><Instagram size={30} /></div>
               <div className='icons'><Linkedin size={30} /></div>
               <div className='icons'><MessageCircleHeart size={30} /></div>
             </div>
-          </div>
-          <div className="col-md-6" class="text-center"  >
             <ul className='blogs-fnav'>
               <li className='nav-all'><a href="#home">Home</a></li>
               <li className='nav-all'><a href="#about">About</a></li>
@@ -70,11 +66,9 @@ const Blogs = () => {
               <li className='nav-all'><a href="#contact">Contact</a></li>
               <li className='nav-all'><a href="#blogs">Blogs</a></li>
             </ul>
+            <p className='last'>Created By <span className='last-only'>Abdikadir Nasir</span> | All Rights Reserved</p>
           </div>
-          <p className='last'>Created By <span className='last-only'>Abdikadir Nasir</span> | All Rights Reserved</p>
-
         </div>
-
       </footer>
 
 
