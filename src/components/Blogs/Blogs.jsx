@@ -50,7 +50,7 @@ const Blogs = () => {
 
       <footer className='footer'>
         <div className="row" >
-          <div className="col-md-6" class="text-center" >
+          <div className="col-md-6 text-center"  >
 
             <div className='blogs-ficons' >
 

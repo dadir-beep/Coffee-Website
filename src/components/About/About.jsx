@@ -10,7 +10,7 @@ const About = () => {
         <h1 className='about-title'><span className='about-only'>ABOUT</span> US</h1>
 
         <div className='container'>
-          <div className="row">
+          <div className="row align-items-center">
             <div className="col-md-6">
               <img src={about} alt="" className='about-image' />
             </div>
@@ -23,11 +23,6 @@ const About = () => {
               </div>
             </div>
           </div>
-
-          {/* #331711;
-         #6C5341;
-          #584E3D;
-          #ffffff; */}
 
         </div>
       </div>

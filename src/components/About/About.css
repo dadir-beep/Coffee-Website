@@ -1,5 +1,7 @@
 .about-page {
     background-color: black;
+    display: flex;
+    align-items: center;
 }
 
 .about-title {
@@ -7,6 +9,8 @@
     color: white;
 
 }
+
+
 
 .about-only {
     color: #6C5341;

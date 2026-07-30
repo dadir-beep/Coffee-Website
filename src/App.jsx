@@ -27,10 +27,10 @@ function App() {
       <Header />
       <About />
       <Menu />
-      <Products/>
-      <Review/>
-      <Contacts/>
-      <Blogs/>
+      <Products />
+      <Review />
+      <Contacts />
+      <Blogs />
 
       {/* <BrowserRouter>
         <Routes>
